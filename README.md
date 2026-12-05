@@ -1,6 +1,6 @@
 ### EX6 Information Retrieval Using Vector Space Model in Python
-### Name: Vignesh V
-### Reg no: 212223110062
+### Name: BHARANI KUMAR.S
+### Reg no: 212224230035
 ### AIM: To implement Information Retrieval Using Vector Space Model in Python.
 ### Description: 
 <div align = "justify">
